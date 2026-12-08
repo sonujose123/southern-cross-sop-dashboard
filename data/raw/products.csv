@@ -1,0 +1,13 @@
+product_id,product_name,product_category,package_size_litres,units_per_case,production_line,unit_cost,selling_price,shelf_life_days,active_status
+SKU-001,Southern Cross Spring Water 600 mL,Bottled water,0.6,12,Line 1,4.8,7.2,365,Active
+SKU-002,Southern Cross Spring Water 1.5 L,Bottled water,1.5,6,Line 1,5.4,8.1,365,Active
+SKU-003,Citrus Burst Flavoured Water 500 mL,Flavoured water,0.5,12,Line 2,5.9,9.6,270,Active
+SKU-004,Berry Blast Flavoured Water 500 mL,Flavoured water,0.5,12,Line 2,6.1,9.9,270,Active
+SKU-005,Sunshine Orange Juice 1 L,Orange juice,1.0,6,Line 3,9.8,14.4,120,Active
+SKU-006,Sunshine Orange Juice 2 L,Orange juice,2.0,4,Line 3,12.6,18.9,120,Active
+SKU-007,Orchard Apple Juice 1 L,Apple juice,1.0,6,Line 3,10.4,15.6,120,Active
+SKU-008,Orchard Apple Juice 2 L,Apple juice,2.0,4,Line 3,13.2,19.8,120,Active
+SKU-009,Volt Energy Drink 250 mL,Energy drinks,0.25,24,Line 4,11.2,21.6,300,Active
+SKU-010,Volt Energy Drink Sugar-Free 250 mL,Energy drinks,0.25,24,Line 4,11.2,21.6,300,Active
+SKU-011,HydraMax Sports Drink Blue Raspberry 600 mL,Sports drinks,0.6,12,Line 4,8.9,15.0,240,Active
+SKU-012,HydraMax Sports Drink Fruit Punch 600 mL,Sports drinks,0.6,12,Line 4,9.1,15.3,240,Active

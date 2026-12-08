@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Streamlit / local secrets
+.streamlit/secrets.toml
+.env
+
+# OS noise
+.DS_Store
+
+# Rebuilt from CSVs on first load by src/data_loader.py
+data/processed/*.db

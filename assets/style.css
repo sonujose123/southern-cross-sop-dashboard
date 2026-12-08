@@ -1,0 +1,22 @@
+/* Southern Cross Beverages - dashboard theme (Australian ready-to-drink) */
+:root{
+  --scb-navy:#0f2b46; --scb-teal:#0e7c7b; --scb-gold:#d9a441; --scb-sand:#f7f4ee;
+  --scb-danger:#c0392b; --scb-warn:#e67e22;
+}
+.main .block-container{max-width:1280px;padding-top:1.2rem;padding-bottom:2rem}
+h1{color:var(--scb-navy);letter-spacing:-0.01em}
+h2,h3{color:var(--scb-navy)}
+.stApp{background:linear-gradient(180deg,#fdfbf7 0%,#f7f4ee 260px,#f7f4ee 100%)}
+[data-testid="stSidebar"]{background:var(--scb-navy)}
+[data-testid="stSidebar"] *{color:#e8eef4}
+[data-testid="stMetric"]{background:#ffffff;border:1px solid #e3ddcf;border-top:4px solid var(--scb-teal);border-radius:10px;padding:12px 14px;box-shadow:0 1px 3px rgba(15,43,70,.06)}
+[data-testid="stMetricLabel"]{font-size:.78rem;text-transform:uppercase;letter-spacing:.05em;color:#5b6b7a}
+[data-testid="stMetricValue"]{color:var(--scb-navy);font-weight:700}
+.scb-hero{background:linear-gradient(120deg,var(--scb-navy) 0%,#1b4a73 55%,var(--scb-teal) 130%);color:#fff;border-radius:14px;padding:22px 26px;margin-bottom:18px}
+.scb-hero h1{color:#fff;margin:0 0 4px 0;font-size:1.9rem}
+.scb-hero p{color:#cfe4ef;margin:0}
+.scb-kicker{text-transform:uppercase;letter-spacing:.14em;font-size:.72rem;color:var(--scb-gold);font-weight:700}
+.scb-note{background:#fff;border-left:4px solid var(--scb-gold);border-radius:8px;padding:10px 14px;color:#4a3f2a;font-size:.9rem;margin:10px 0}
+.scb-alert{background:#fdecea;border:1px solid #f5c6c0;border-left:4px solid var(--scb-danger);border-radius:8px;padding:10px 14px;color:#7b1d12;font-size:.92rem;margin:8px 0}
+.scb-foot{color:#8a94a0;font-size:.78rem;border-top:1px solid #e3ddcf;padding-top:10px;margin-top:26px}
+div[data-testid="stDataFrame"]{border:1px solid #e3ddcf;border-radius:10px}
